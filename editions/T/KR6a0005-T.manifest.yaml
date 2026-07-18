@@ -23,7 +23,7 @@ assets:
   - {seq: 1, filename: KR6a0005_001-T.yaml, hash: 'sha256:fd6c79cb0db1f74fe8b43c8327b550306e79586babfa73525f65c3414100ff83'}
   - {seq: 2, filename: KR6a0005_002-T.yaml, hash: 'sha256:3640e62bdb7dad76817eac358a0ced1ac374734833f1a4f8193ce0b8416619cb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0005_000-T.markers.yaml, hash: 'sha256:08521dfe471f9892f88168c9c0f62673ebe2714eab2af98c5853c86660a444e1'}
+  - {seq: 0, role: markers, filename: assets/KR6a0005_000-T.markers.yaml, hash: 'sha256:c35566e102307de331c75a2bc372a768e896d13ba29b644882d00221ebb366a5'}
   - {seq: 1, role: markers, filename: assets/KR6a0005_001-T.markers.yaml, hash: 'sha256:200928bc2c188c948a4575129043668ad141946a8c05a8d9d47cfeeb8e0e1c17'}
   - {seq: 2, role: markers, filename: assets/KR6a0005_002-T.markers.yaml, hash: 'sha256:6bb7c498481c01c4656de6b980f23f21aec0ca07ff74e790c02c2f225be52e9d'}
 table_of_contents:
@@ -47,4 +47,4 @@ table_of_contents:
   label: 佛般泥洹經卷下
   type: juan
   level: 1
-hash: sha256:0392f4c6c398c0d0e717505d54559eb0cf1c5a1b69176f88e7db78711c07a363
+hash: sha256:9452f5ab1b8e54d4c85d26b93f0b6a238b694f524e6de418726f395da7ed136e
